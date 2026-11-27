@@ -5,7 +5,7 @@ Dynamic 3D robot action game for PC featuring fast-paced 5v5 team battles, Hardc
 ---
 
 ### ⬇️ Download & Play (Windows PC)
-👉 **[Download RoboWar v2.5.6 Installer (Latest Release)](https://github.com)**
+👉 **[Download RoboWar v2.5.6 Installer (Latest Release)](https://github.com/Danya63490/RoboWar-Game/releases/tag/v2.5.6)**
 
 > **Installation Tips:**
 > - **Windows SmartScreen:** Since this is an independent release without a paid digital certificate, Windows may show a warning — simply click **"More info" → "Run anyway"**.
