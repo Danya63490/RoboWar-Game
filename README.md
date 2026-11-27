@@ -23,4 +23,4 @@ Dynamic 3D robot action game for PC featuring fast-paced 5v5 team battles, Hardc
 
 ### 💬 Community & Support
 Join our official Discord server for updates, bug reports, and giveaways:  
-👉 **[Join Official Discord](https://discord.gg)**
+👉 **[Join Official Discord](https://discord.gg/mn8dqTXD4M)**
